@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>子どもの近視用メガネレンズ | アイメガネ（v2 確認用）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --deep:#244a6b; --blue:#5faed8; --blue-d:#2f7fab; --pale:#bfe8f8; --sky:#e6f5fb; --cream:#fafaf8; --white:#fff;
+    --orange:#f58220; --orange-d:#c96b1a; --yellow:#f2db5b; --text:#244a6b; --muted:#5b7185; --rule:#cfe6f1;
+    --serif:'Zen Maru Gothic','Hiragino Maru Gothic ProN','Yu Gothic',sans-serif;
+    --sans:'Noto Sans JP','Hiragino Kaku Gothic ProN','Yu Gothic','Meiryo',sans-serif;
+    --r:20px; --r-sm:14px; --r-pill:100px;
+    --shadow-sm:0 2px 14px rgba(36,74,107,.08);
+  }
+  html { overflow-x:hidden; scroll-behavior:smooth; scroll-padding-top:68px; }
+  body { font-family:var(--sans); background:var(--cream); color:var(--text); font-size:16px; line-height:1.8; padding-bottom:68px; overflow-x:hidden; }
+  img { max-width:100%; display:block; }
+  a { color:inherit; }
+  p, li, summary, .faq-item div { text-wrap:pretty; }
+  .h2, h3 { text-wrap:balance; }
+  .wrap { max-width:960px; margin:0 auto; padding:0 24px; }
+  section { padding:64px 0; }
+  .bg-sky { background:var(--sky); }
+  .h2 { font-family:var(--serif); font-size:24px; font-weight:700; line-height:1.45; letter-spacing:.03em; margin-bottom:12px; }
+  .lead { font-size:16px; margin-bottom:28px; }
+  .note { font-size:12px; color:var(--muted); line-height:1.7; }
+  .mk { background:linear-gradient(transparent 68%, var(--yellow) 68%); }
+  .btn { display:flex; align-items:center; justify-content:center; min-height:54px; padding:12px 24px; border-radius:var(--r-pill); background:var(--orange); color:#fff; font-size:16px; font-weight:700; text-decoration:none; }
+  .btn:hover { background:var(--orange-d); }
+  .btn-line { background:#fff; color:var(--deep); border:2px solid var(--blue); }
+  .btn-line:hover { background:var(--sky); }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline:3px solid var(--blue-d); outline-offset:2px; }
+
+  /* ヘッダー */
+  .pg-topbar { position:sticky; top:0; z-index:40; display:flex; align-items:center; justify-content:space-between; height:60px; padding:0 24px; background:rgba(250,250,248,.96); }
+  .pg-logo-img { height:34px; width:auto; }
+  .pg-nav { display:none; }
+  .pg-hamburger { display:flex; flex-direction:column; justify-content:center; align-items:center; gap:5px; width:44px; height:44px; margin-right:-10px; background:none; border:none; cursor:pointer; }
+  .pg-hamburger span { display:block; width:22px; height:2px; background:var(--deep); transition:transform .25s,opacity .2s; }
+  .pg-hamburger.is-active span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
+  .pg-hamburger.is-active span:nth-child(2) { opacity:0; }
+  .pg-hamburger.is-active span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
+  .pg-mobile-menu { display:none; position:fixed; top:60px; left:0; right:0; z-index:39; background:#fff; box-shadow:0 12px 24px rgba(36,74,107,.14); }
+  .pg-mobile-menu.is-open { display:block; }
+  .pg-mobile-menu a { display:block; padding:15px 24px; border-top:1px solid var(--rule); font-size:15px; font-weight:500; text-decoration:none; }
+
+  /* 最初の画面 */
+  .hero-photo img { width:100%; height:auto; aspect-ratio:2/1; object-fit:cover; object-position:20% 50%; }
+  .hero-text { padding:18px 24px 8px; }
+  .hero-kicker { font-size:14px; font-weight:700; color:var(--blue-d); margin-bottom:6px; }
+  .hero-text h1 { font-family:var(--serif); font-size:33px; font-weight:700; line-height:1.35; letter-spacing:.05em; margin-bottom:12px; }
+  .hero-sub { font-size:14px; margin-bottom:18px; }
+  .hero-points { list-style:none; border-top:1px solid var(--rule); margin-bottom:22px; }
+  .hero-points li { display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid var(--rule); font-size:15px; font-weight:500; }
+  .hero-points svg { flex-shrink:0; }
+
+  /* ちがい */
+  .diff { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:12px; }
+  .diff-item { background:#fff; border-radius:var(--r); padding:18px 12px 16px; text-align:center; box-shadow:var(--shadow-sm); }
+  .diff-item.is-on { outline:2px solid var(--blue); }
+  .diff-name { font-family:var(--serif); font-size:15px; font-weight:700; line-height:1.45; margin-bottom:12px; min-height:44px; display:flex; align-items:center; justify-content:center; }
+  .diff-item svg { width:100%; max-width:140px; height:auto; }
+  .diff-item p { font-size:13px; line-height:1.65; margin-top:12px; text-align:left; }
+  .same { background:#fff; border-radius:var(--r); padding:20px; margin-top:20px; display:flex; align-items:center; gap:14px; box-shadow:var(--shadow-sm); }
+  .same img { width:66px; flex-shrink:0; }
+  .same-t { font-family:var(--serif); font-size:17px; font-weight:700; line-height:1.5; }
+  .same-d { font-size:14px; line-height:1.7; margin-top:2px; }
+
+  /* くらべる表 */
+  .cmp { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+  .cmp-col { display:grid; grid-row:span 6; grid-template-rows:subgrid; row-gap:0; background:#fff; border:1px solid var(--rule); border-radius:var(--r); overflow:hidden; text-align:center; }
+  .cmp-name { background:var(--blue-d); color:#fff; font-family:var(--serif); font-size:16px; font-weight:700; line-height:1.4; padding:12px 6px; display:flex; flex-direction:column; justify-content:center; }
+  .cmp-name small { font-family:var(--sans); font-size:11px; font-weight:400; }
+  .cmp-img { padding:14px 12px 4px; }
+  .cmp-img img { width:100%; height:auto; }
+  .cmp-row { padding:10px 12px; font-size:13px; line-height:1.65; border-bottom:1px solid var(--rule); }
+  .cmp-row b { display:block; font-size:11px; font-weight:500; color:var(--muted); }
+  .cmp-left { text-align:left; }
+  .cmp-price { padding:14px 6px; font-size:12px; line-height:1.5; }
+  .cmp-price strong { display:block; font-size:22px; font-weight:700; color:var(--orange-d); line-height:1.4; letter-spacing:-.01em; }
+  .cmp-link { font-size:12px; padding:12px 6px 14px; color:var(--blue-d); text-underline-offset:3px; }
+  .cmp-after { margin-top:16px; font-size:14px; line-height:1.8; }
+
+  /* 処方箋の2択 */
+  .rx { display:grid; gap:16px; }
+  .rx-card { background:#fff; border-radius:var(--r); padding:24px 20px; box-shadow:var(--shadow-sm); }
+  .rx-q { font-family:var(--serif); font-size:19px; font-weight:700; line-height:1.45; margin-bottom:6px; }
+  .rx-card p.rx-d { font-size:14px; margin-bottom:16px; }
+  .rx-choice { list-style:none; margin-bottom:18px; }
+  .rx-choice li { font-size:14px; line-height:1.7; padding:10px 0 10px 14px; border-top:1px solid var(--rule); position:relative; }
+  .rx-choice li::before { content:""; position:absolute; left:0; top:19px; width:6px; height:6px; border-radius:50%; background:var(--blue); }
+
+  /* 保証 */
+  .war-head { display:flex; align-items:flex-end; justify-content:space-between; gap:8px; }
+  .war-head img { height:92px; width:auto; flex-shrink:0; }
+  .war { border-top:2px solid var(--blue); }
+  .war-item { border-bottom:1px solid var(--rule); }
+  .war-item summary { list-style:none; cursor:pointer; padding:18px 30px 18px 0; position:relative; }
+  .war-item summary::-webkit-details-marker { display:none; }
+  .war-item summary::after { content:""; position:absolute; right:6px; top:50%; width:9px; height:9px; border-right:2px solid var(--blue-d); border-bottom:2px solid var(--blue-d); transform:translateY(-70%) rotate(45deg); }
+  .war-item[open] summary::after { transform:translateY(-20%) rotate(225deg); }
+  .war-line { display:flex; align-items:baseline; justify-content:space-between; gap:12px; }
+  .war-line + .war-line { margin-top:4px; }
+  .war-when { font-size:15px; line-height:1.5; }
+  .war-what { font-family:var(--serif); font-size:20px; font-weight:700; color:var(--orange-d); white-space:nowrap; }
+  .war-name { display:block; font-size:12px; color:var(--muted); margin-bottom:2px; }
+  .war-body { font-size:14px; line-height:1.8; padding:0 0 18px; }
+  .war-body .note { margin-top:6px; }
+
+  /* お店のサポート */
+  .sup { display:grid; gap:24px; }
+  .sup-item { display:grid; grid-template-columns:124px 1fr; gap:16px; align-items:center; }
+  .sup-item img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:var(--r-sm); }
+  .sup-item h3 { font-family:var(--serif); font-size:17px; font-weight:700; line-height:1.45; margin-bottom:4px; }
+  .sup-item p { font-size:14px; line-height:1.7; }
+
+  /* 流れ */
+  .flow { list-style:none; }
+  .flow li { position:relative; padding:0 0 26px 54px; }
+  .flow li::before { content:attr(data-n); position:absolute; left:0; top:0; width:36px; height:36px; border-radius:50%; background:var(--blue-d); color:#fff; font-family:var(--serif); font-size:18px; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .flow li:not(:last-child)::after { content:""; position:absolute; left:17px; top:42px; bottom:6px; width:2px; background:var(--pale); }
+  .flow li:last-child { padding-bottom:0; }
+  .flow-place { display:inline-block; font-size:12px; color:var(--blue-d); line-height:1.4; }
+  .flow h3 { font-family:var(--serif); font-size:18px; font-weight:700; line-height:1.45; }
+  .flow p { font-size:14px; line-height:1.75; margin-top:2px; }
+
+  /* 店舗検索（もとのページの部品） */
+  .sec-shop { background: var(--cream); }
+  .sec-shop .wrap { text-align: center; }
+  .shop-h2-row { position: relative; margin-bottom: 14px; }
+  .shop-mascot { position: absolute; top: -20px; left: 50%; margin-left: 235px; height: clamp(110px, calc(88.87px + 5.63vw), 170px); width: auto; }
+  .shop-intro { font-size: 15px; color: var(--muted); line-height: 1.8; margin: 0 auto 24px; max-width: 560px; }
+  .shop-rx-note { text-align: center; margin: 0 auto 28px; }
+  .shop-rx-note p { font-size: 15px; color: var(--text); line-height: 1.8; }
+  .shop-geo-wrap { max-width: 420px; margin: 0 auto; }
+  .shop-geo-btn { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; padding: 16px 20px; background: var(--deep); color: #fff; font-size: 16px; font-weight: 700; border: none; border-radius: var(--r-sm); cursor: pointer; transition: background .2s; font-family: var(--sans); }
+  .shop-geo-btn:hover { background: var(--blue); }
+  .shop-geo-btn:disabled { opacity: .6; cursor: default; }
+  .shop-geo-icon { font-size: 18px; }
+  .shop-divider { display: flex; align-items: center; gap: 12px; margin: 18px 0; color: var(--muted); font-size: 13px; }
+  .shop-divider::before, .shop-divider::after { content: ''; flex: 1; height: 1px; background: var(--rule); }
+  .shop-search-form { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
+  .shop-zip-label { font-size: 18px; font-weight: 700; color: var(--deep); }
+  .shop-zip-input { width: 80px; padding: 12px 16px; font-size: 18px; font-weight: 700; text-align: center; border: 2px solid var(--rule); border-radius: var(--r-sm); font-family: inherit; color: var(--deep); transition: border-color .2s; }
+  .shop-zip-input-lg { width: 100px; }
+  .shop-zip-input:focus { outline: none; border-color: var(--blue); }
+  .shop-zip-sep { font-size: 18px; font-weight: 700; color: var(--muted); }
+  .shop-search-btn { padding: 12px 28px; background: var(--orange); color: #fff; font-size: 16px; font-weight: 700; border: none; border-radius: var(--r-sm); cursor: pointer; transition: background .2s; font-family: var(--sans); }
+  .shop-search-btn:hover { background: var(--orange-d); }
+  .shop-count { font-size: 14px; font-weight: 700; color: var(--muted); margin-bottom: 16px; }
+  .shop-count-zip { font-weight: 700; color: var(--blue); }
+  .shop-count-note { display: inline-block; margin-top: 4px; font-size: 11px; color: var(--muted); }
+  .shop-results { text-align: left; margin-bottom: 8px; max-width: 900px; margin-left: auto; margin-right: auto; }
+  .shop-initial, .shop-more-list { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .shop-more-list { display: none; margin-top: 16px; }
+  .shop-more-list.open { display: grid; }
+  .shop-more-wrap { position: relative; text-align: center; }
+  .shop-more-list-outer { display: none; position: relative; margin-top: 16px; }
+  .shop-more-list-outer.open { display: block; }
+  .shop-more-list-outer .shop-more-list { display: grid !important; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .shop-more-btn { display: inline-block; margin: 24px auto 0; padding: 4px 2px; background: none; border: none; color: var(--blue); font-size: 14px; font-weight: 700; letter-spacing: .04em; cursor: pointer; transition: opacity .2s; text-decoration: underline; text-underline-offset: 4px; }
+  .shop-more-btn:hover { opacity: .7; }
+  .shop-more-btn-text::after { content: ' \25bc'; font-size: 1.2em; margin-left: 6px; text-decoration: none; display: inline-block; }
+  .shop-more-btn.open .shop-more-btn-text::after { content: ' \25b2'; }
+  .shop-back-rail { display: none; }
+  .shop-back-top-fixed { position: fixed; top: 50%; transform: translateY(-50%) scale(0.8); display: flex; flex-direction: column; align-items: center; color: var(--blue); font-size: 13px; font-weight: 700; text-decoration: none; letter-spacing: .14em; cursor: pointer; z-index: 35; padding: 10px 6px; opacity: 0; pointer-events: none; transition: opacity .4s ease, transform .4s ease; }
+  .shop-back-top-fixed.visible { opacity: 1; pointer-events: auto; transform: translateY(-50%) scale(1); }
+  .shop-back-top-fixed .shop-back-text { writing-mode: vertical-rl; text-orientation: mixed; }
+  .shop-back-arrows { display: block; width: 14px; height: 16px; margin: 0 auto 8px; position: relative; font-size: 0; }
+  .shop-back-arrows::before, .shop-back-arrows::after { content: ''; position: absolute; left: 50%; width: 9px; height: 9px; border-top: 2px solid currentColor; border-right: 2px solid currentColor; transform: translateX(-50%) rotate(-45deg); }
+  .shop-back-arrows::before { top: -1px; }
+  .shop-back-arrows::after { top: 5px; }
+  .shop-back-top-fixed:hover { opacity: .6; color: var(--orange); }
+  .shop-card { border: 1px solid var(--rule); border-radius: var(--r-sm); padding: 20px 24px; background: var(--white); transition: box-shadow .2s ease, border-color .2s ease; }
+  .shop-card:hover { box-shadow: var(--shadow-sm); border-color: var(--blue); }
+  .shop-card-name { font-size: 16px; font-weight: 700; color: var(--deep); margin-bottom: 6px; }
+  .shop-card-addr { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+  .shop-card-distance { font-size: 13px; color: var(--blue); font-weight: 700; margin-bottom: 12px; }
+  .shop-card-distance strong { font-weight: 700; }
+  .shop-card-btns { display: flex; gap: 8px; }
+  .shop-btn-web, .shop-btn-tel { flex: 1; padding: 10px 0; text-align: center; font-size: 13.5px; font-weight: 700; border-radius: var(--r-sm); text-decoration: none; display: block; transition: all .2s; }
+  .shop-btn-web { background: var(--blue); color: #fff; border: none; }
+  .shop-btn-web:hover { background: var(--deep); }
+  .shop-btn-tel { background: #fff; color: var(--blue); border: 2px solid var(--blue); }
+  .shop-btn-tel:hover { background: var(--blue); color: #fff; }
+  .shop-hero-card { background: var(--white); border: 2.5px solid var(--blue); border-radius: var(--r); overflow: hidden; display: flex; margin-bottom: 24px; box-shadow: var(--shadow-sm); }
+  .shop-hero-photo { width: 46%; flex-shrink: 0; background: var(--pale); position: relative; overflow: hidden; min-height: 260px; }
+  .shop-hero-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .shop-hero-photo-ph { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, var(--sky) 0%, var(--pale) 100%); color: var(--muted); font-size: 14px; letter-spacing: .1em; }
+  .shop-hero-body { flex: 1; padding: clamp(24px, 3vw, 36px) clamp(20px, 2.5vw, 32px); display: flex; flex-direction: column; justify-content: center; min-width: 0; text-align: left; }
+  .shop-hero-badge { color: var(--blue); font-weight: 700; font-size: 13px; letter-spacing: .06em; margin-bottom: 10px; }
+  .shop-hero-name { font-size: clamp(19px, 2.2vw, 24px); font-weight: 700; color: var(--deep); line-height: 1.3; margin-bottom: 14px; }
+  .shop-hero-addr { font-size: 14px; color: var(--text); margin-bottom: 10px; line-height: 1.6; }
+  .shop-hero-distance { font-size: 15px; color: var(--blue); font-weight: 700; margin-bottom: 20px; }
+  .shop-hero-distance strong { font-size: 1.15em; font-weight: 700; }
+  .shop-hero-btns { display: flex; gap: 12px; }
+  .shop-hero-btn { flex: 1; padding: 14px 8px; text-align: center; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: var(--r-sm); transition: all .2s; }
+  .shop-hero-btn-web { background: var(--blue); color: #fff; border: 2px solid var(--blue); }
+  .shop-hero-btn-web:hover { background: var(--deep); border-color: var(--deep); }
+  .shop-hero-btn-tel { background: #fff; color: var(--blue); border: 2px solid var(--blue); }
+  .shop-hero-btn-tel:hover { background: var(--blue); color: #fff; }
+  .shop-others-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 16px; }
+  .shop-empty { grid-column: 1/-1; text-align: center; color: var(--muted); padding: 24px 16px; font-size: 14px; line-height: 1.7; }
+  .shop-draft-note { font-size: 12px; color: var(--muted); background: var(--pale); display: inline-block; padding: 6px 16px; border-radius: var(--r-pill); margin-bottom: 20px; }
+  .sec-shop .wrap { text-align:left; }
+  .shop-intro { font-size:14px; color:var(--text); margin:0 0 20px; max-width:none; }
+  .shop-card { padding:18px; }
+  .shop-card-addr { color:var(--muted); line-height:1.6; }
+  .shop-btn-web, .shop-btn-tel { font-size:14px; padding:11px 0; }
+  .shop-btn-web, .shop-hero-btn-web { background:var(--blue-d); border-color:var(--blue-d); }
+  .shop-btn-tel, .shop-hero-btn-tel { color:var(--blue-d); border-color:var(--blue-d); }
+  .shop-btn-web { border:2px solid var(--blue-d); }
+  .shop-more-wrap, .shop-count { text-align:center; }
+  .shop-zip-input { width:84px; }
+  .shop-zip-input-lg { width:98px; }
+  .shop-search-btn { padding:12px 20px; }
+
+  /* 質問 */
+  .faq-item { background:#fff; border-radius:var(--r-sm); margin-bottom:10px; }
+  .faq-item summary { list-style:none; cursor:pointer; position:relative; padding:16px 44px 16px 18px; font-size:15px; font-weight:500; line-height:1.6; }
+  .faq-item summary::-webkit-details-marker { display:none; }
+  .faq-item summary::after { content:""; position:absolute; right:20px; top:50%; width:9px; height:9px; border-right:2px solid var(--blue-d); border-bottom:2px solid var(--blue-d); transform:translateY(-70%) rotate(45deg); }
+  .faq-item[open] summary::after { transform:translateY(-20%) rotate(225deg); }
+  .faq-item div { padding:0 18px 18px; font-size:14px; line-height:1.85; }
+
+  .cta { text-align:center; }
+  .cta img { height:120px; width:auto; margin:0 auto 14px; }
+  .cta p { font-size:14px; margin-bottom:22px; }
+  .cta .btn { max-width:360px; margin:0 auto; }
+
+  .footer { background:#fff; padding:32px 24px; font-size:12px; line-height:1.8; color:var(--muted); }
+  .footer-in { max-width:912px; margin:0 auto; }
+  .footer img { height:32px; width:auto; margin-bottom:14px; }
+  .footer nav { display:flex; flex-wrap:wrap; gap:4px 20px; margin-bottom:12px; font-size:13px; color:var(--text); }
+  .footer p + p { margin-top:10px; font-size:11px; }
+
+  /* 下の固定ボタン */
+  .sticky-cta { position:fixed; left:0; right:0; bottom:0; z-index:50; background:rgba(255,255,255,.94); box-shadow:0 -2px 14px rgba(36,74,107,.14); padding:8px 16px calc(8px + env(safe-area-inset-bottom)); transition:transform .25s,opacity .25s; }
+  .sticky-cta.is-hidden { transform:translateY(100%); opacity:0; pointer-events:none; visibility:hidden; }
+  .sticky-btn-primary { display:flex; align-items:center; justify-content:center; gap:8px; max-width:420px; margin:0 auto; min-height:50px; border-radius:var(--r-pill); background:var(--orange); color:#fff; font-size:16px; font-weight:700; text-decoration:none; border:2px solid var(--orange); }
+  .sticky-btn-primary.is-back { background:#fff; color:var(--orange-d); }
+
+  @media (max-width:740px) {
+    .shop-initial, .shop-more-list-outer .shop-more-list, .shop-others-grid { grid-template-columns:1fr; gap:12px; }
+    .shop-hero-card { flex-direction:column; }
+    .shop-hero-photo { width:100%; min-height:180px; }
+    .shop-back-top-fixed { display:none; }
+  }
+  @media (max-width:359px) { .wrap,.hero-text { padding-left:18px; padding-right:18px; } .hero-text h1 { font-size:29px; } .cmp-price strong { font-size:19px; } }
+  @media (min-width:741px) {
+    section { padding:88px 0; }
+    .h2 { font-size:34px; }
+    .pg-topbar { height:72px; padding:0 40px; }
+    .pg-hamburger { display:none; } .pg-mobile-menu, .pg-mobile-menu.is-open { display:none; }
+    .pg-nav { display:flex; gap:28px; font-size:14px; } .pg-nav a { text-decoration:none; }
+    .hero-v3 { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; }
+    .hero-photo, .hero-photo img { height:100%; } .hero-photo img { min-height:560px; aspect-ratio:auto; }
+    .hero-text { padding:32px 48px; max-width:560px; } .hero-text h1 { font-size:46px; } .hero-sub { font-size:16px; }
+    .diff { gap:24px; } .diff-item { padding:28px 28px 24px; } .diff-item svg { max-width:190px; } .diff-name { font-size:19px; min-height:0; } .diff-item p { font-size:15px; }
+    .same { padding:24px 32px; }
+    .cmp { gap:24px; } .cmp-img { padding:24px 24px 8px; } .cmp-img img { width:240px; margin:0 auto; } .cmp-row { font-size:15px; padding:14px 24px; } .cmp-row b { font-size:12px; } .cmp-price strong { font-size:30px; } .cmp-name { font-size:20px; } .cmp-link { font-size:14px; }
+    .rx { grid-template-columns:1fr 1fr; gap:24px; } .rx-card { padding:32px; display:flex; flex-direction:column; } .rx-card .btn { margin-top:auto; }
+    .war-what { font-size:26px; } .war-when { font-size:17px; }
+    .sup { grid-template-columns:repeat(3,1fr); } .sup-item { grid-template-columns:1fr; } .sup-item img { aspect-ratio:3/2; }
+    .flow { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; } .flow li { padding:50px 0 0; } .flow li:not(:last-child)::after { left:46px; right:-14px; top:17px; bottom:auto; width:auto; height:2px; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } * { transition:none !important; } }
+  .pw-gate { position: fixed; inset: 0; z-index: 999; background: var(--cream); display: flex; align-items: center; justify-content: center; padding: 20px; }
+  .pw-gate-box { background: #fff; border-radius: var(--r); box-shadow: var(--shadow-sm); padding: 40px 36px; max-width: 360px; width: 100%; text-align: center; }
+  .pw-gate-box h1 { font-family: var(--serif); font-size: 19px; color: var(--deep); margin-bottom: 8px; }
+  .pw-gate-box p { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+  .pw-gate-input { width: 100%; padding: 12px 16px; border: 2px solid var(--rule); border-radius: var(--r-sm); font-size: 15px; margin-bottom: 12px; box-sizing: border-box; text-align: center; }
+  .pw-gate-input:focus { outline: none; border-color: var(--blue); }
+  .pw-gate-btn { width: 100%; padding: 12px; background: var(--orange); color: #fff; border: none; border-radius: var(--r-pill); font-size: 15px; font-weight: 700; cursor: pointer; font-family: var(--sans); }
+  .pw-gate-btn:hover { background: var(--orange-d); }
+  .pw-gate-error { color: #d9534f; font-size: 12.5px; margin-top: 10px; display: none; }
+  .pw-gate.is-unlocked { display: none; }
+  body.pw-locked { overflow: hidden; }
+</style>
+</head>
+<body>
+<div class="pw-gate" id="pwGate">
+  <div class="pw-gate-box">
+    <h1>閲覧にはパスワードが必要です</h1>
+    <p>レビュー用の確認ページです。<br>パスワードを入力してください。</p>
+    <input type="password" class="pw-gate-input" id="pwGateInput" placeholder="パスワード" autocomplete="off">
+    <button type="button" class="pw-gate-btn" id="pwGateBtn">閲覧する</button>
+    <p class="pw-gate-error" id="pwGateError">パスワードが違います。</p>
+  </div>
+</div>
+
+
+<header class="pg-topbar">
+  <a href="https://www.aimegane.com/" target="_blank" rel="noopener"><img src="images/aimegane_logo.png" alt="アイメガネ" class="pg-logo-img"></a>
+  <nav class="pg-nav"><a href="#difference">ふつうのメガネとのちがい</a><a href="#product">レンズと価格</a><a href="#warranty">保証</a><a href="#flow">購入の流れ</a><a href="#shop-search">店舗を探す</a></nav>
+  <button type="button" class="pg-hamburger" aria-label="メニュー" aria-expanded="false" aria-controls="pgMobileMenu"><span></span><span></span><span></span></button>
+</header>
+<nav class="pg-mobile-menu" id="pgMobileMenu">
+  <a href="#difference">ふつうのメガネとのちがい</a><a href="#product">2つのレンズと価格</a><a href="#prescription">処方箋について</a><a href="#warranty">3つの保証・補償</a><a href="#flow">購入の流れ</a><a href="#shop-search">お近くの店舗を探す</a><a href="#faq">よくある質問</a>
+</nav>
+
+<main>
+<div class="hero-v3">
+  <div class="hero-photo"><img src="images/v2/hero.webp" alt="メガネをかけた子どもの目元" width="1170" height="658"></div>
+  <div class="hero-text">
+    <p class="hero-kicker">お子さまの近視が気になり始めた方へ</p>
+    <h1>子どもの近視用<br>メガネレンズ</h1>
+    <p class="hero-sub">「ミヨスマート」と「エシロール® ステレスト®」をアイメガネ全店で取り扱っています。</p>
+    <ul class="hero-points">
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#5faed8"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>処方箋がなくても、相談は無料</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#5faed8"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>度数が変わっても、1年間レンズ交換無料</li>
+      <li><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#5faed8"/><path d="M5.5 10.2l3 3 6-6.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>こわしても、1回目は無料</li>
+    </ul>
+    <a href="#shop-search" class="btn">相談できる店舗を探す</a>
+    <p class="note" style="margin-top:12px">※保証・補償は、ご購入時に中学生以下の方が対象です。</p>
+  </div>
+</div>
+
+<section id="difference">
+  <div class="wrap">
+    <h2 class="h2">ふつうのメガネと<br>何がちがうの？</h2>
+    <p class="lead">ちがいは、<span class="mk">レンズのつくり</span>です。</p>
+    <div class="diff">
+      <div class="diff-item">
+        <p class="diff-name" style="text-align:center;margin-top:0">ふつうの<br>近視のレンズ</p>
+        <svg viewBox="0 0 140 140" role="img" aria-label="全体が同じ度数のレンズの図"><circle cx="70" cy="70" r="64" fill="#e6f5fb" stroke="#5faed8" stroke-width="2.5"/></svg>
+        <p>全体が、遠くを見るための度数です。</p>
+      </div>
+      <div class="diff-item is-on">
+        <p class="diff-name" style="text-align:center;margin-top:0">子どもの<br>近視用レンズ</p>
+        <svg viewBox="0 0 140 140" role="img" aria-label="まん中のまわりに小さなレンズが並ぶ図"><circle cx="70" cy="70" r="64" fill="#e6f5fb" stroke="#5faed8" stroke-width="2.5"/><g fill="#5faed8"><circle cx="95.9" cy="72.1" r="2.7"/><circle cx="93.8" cy="80.4" r="2.7"/><circle cx="89.1" cy="87.6" r="2.7"/><circle cx="82.4" cy="92.9" r="2.7"/><circle cx="74.3" cy="95.6" r="2.7"/><circle cx="65.7" cy="95.6" r="2.7"/><circle cx="57.6" cy="92.9" r="2.7"/><circle cx="50.9" cy="87.6" r="2.7"/><circle cx="46.2" cy="80.4" r="2.7"/><circle cx="44.1" cy="72.1" r="2.7"/><circle cx="44.8" cy="63.6" r="2.7"/><circle cx="48.2" cy="55.8" r="2.7"/><circle cx="54.0" cy="49.5" r="2.7"/><circle cx="61.6" cy="45.4" r="2.7"/><circle cx="70.0" cy="44.0" r="2.7"/><circle cx="78.4" cy="45.4" r="2.7"/><circle cx="86.0" cy="49.5" r="2.7"/><circle cx="91.8" cy="55.8" r="2.7"/><circle cx="95.2" cy="63.6" r="2.7"/><circle cx="103.9" cy="72.1" r="2.7"/><circle cx="102.3" cy="80.5" r="2.7"/><circle cx="98.7" cy="88.2" r="2.7"/><circle cx="93.3" cy="94.8" r="2.7"/><circle cx="86.4" cy="99.8" r="2.7"/><circle cx="78.5" cy="102.9" r="2.7"/><circle cx="70.0" cy="104.0" r="2.7"/><circle cx="61.5" cy="102.9" r="2.7"/><circle cx="53.6" cy="99.8" r="2.7"/><circle cx="46.7" cy="94.8" r="2.7"/><circle cx="41.3" cy="88.2" r="2.7"/><circle cx="37.7" cy="80.5" r="2.7"/><circle cx="36.1" cy="72.1" r="2.7"/><circle cx="36.6" cy="63.6" r="2.7"/><circle cx="39.2" cy="55.5" r="2.7"/><circle cx="43.8" cy="48.3" r="2.7"/><circle cx="50.0" cy="42.5" r="2.7"/><circle cx="57.5" cy="38.4" r="2.7"/><circle cx="65.7" cy="36.3" r="2.7"/><circle cx="74.3" cy="36.3" r="2.7"/><circle cx="82.5" cy="38.4" r="2.7"/><circle cx="90.0" cy="42.5" r="2.7"/><circle cx="96.2" cy="48.3" r="2.7"/><circle cx="100.8" cy="55.5" r="2.7"/><circle cx="103.4" cy="63.6" r="2.7"/><circle cx="111.9" cy="72.1" r="2.7"/><circle cx="110.7" cy="80.5" r="2.7"/><circle cx="107.7" cy="88.5" r="2.7"/><circle cx="103.2" cy="95.7" r="2.7"/><circle cx="97.4" cy="101.9" r="2.7"/><circle cx="90.4" cy="106.7" r="2.7"/><circle cx="82.6" cy="110.1" r="2.7"/><circle cx="74.2" cy="111.8" r="2.7"/><circle cx="65.8" cy="111.8" r="2.7"/><circle cx="57.4" cy="110.1" r="2.7"/><circle cx="49.6" cy="106.7" r="2.7"/><circle cx="42.6" cy="101.9" r="2.7"/><circle cx="36.8" cy="95.7" r="2.7"/><circle cx="32.3" cy="88.5" r="2.7"/><circle cx="29.3" cy="80.5" r="2.7"/><circle cx="28.1" cy="72.1" r="2.7"/><circle cx="28.5" cy="63.6" r="2.7"/><circle cx="30.6" cy="55.4" r="2.7"/><circle cx="34.4" cy="47.8" r="2.7"/><circle cx="39.6" cy="41.1" r="2.7"/><circle cx="46.0" cy="35.5" r="2.7"/><circle cx="53.4" cy="31.4" r="2.7"/><circle cx="61.5" cy="28.9" r="2.7"/><circle cx="70.0" cy="28.0" r="2.7"/><circle cx="78.5" cy="28.9" r="2.7"/><circle cx="86.6" cy="31.4" r="2.7"/><circle cx="94.0" cy="35.5" r="2.7"/><circle cx="100.4" cy="41.1" r="2.7"/><circle cx="105.6" cy="47.8" r="2.7"/><circle cx="109.4" cy="55.4" r="2.7"/><circle cx="111.5" cy="63.6" r="2.7"/><circle cx="120.0" cy="72.1" r="2.7"/><circle cx="118.9" cy="80.5" r="2.7"/><circle cx="116.4" cy="88.6" r="2.7"/><circle cx="112.6" cy="96.2" r="2.7"/><circle cx="107.5" cy="103.0" r="2.7"/><circle cx="101.4" cy="108.9" r="2.7"/><circle cx="94.4" cy="113.7" r="2.7"/><circle cx="86.7" cy="117.1" r="2.7"/><circle cx="78.5" cy="119.3" r="2.7"/><circle cx="70.0" cy="120.0" r="2.7"/><circle cx="61.5" cy="119.3" r="2.7"/><circle cx="53.3" cy="117.1" r="2.7"/><circle cx="45.6" cy="113.7" r="2.7"/><circle cx="38.6" cy="108.9" r="2.7"/><circle cx="32.5" cy="103.0" r="2.7"/><circle cx="27.4" cy="96.2" r="2.7"/><circle cx="23.6" cy="88.6" r="2.7"/><circle cx="21.1" cy="80.5" r="2.7"/><circle cx="20.0" cy="72.1" r="2.7"/><circle cx="20.4" cy="63.6" r="2.7"/><circle cx="22.2" cy="55.4" r="2.7"/><circle cx="25.4" cy="47.5" r="2.7"/><circle cx="29.8" cy="40.3" r="2.7"/><circle cx="35.4" cy="33.9" r="2.7"/><circle cx="42.0" cy="28.6" r="2.7"/><circle cx="49.4" cy="24.4" r="2.7"/><circle cx="57.4" cy="21.6" r="2.7"/><circle cx="65.8" cy="20.2" r="2.7"/><circle cx="74.2" cy="20.2" r="2.7"/><circle cx="82.6" cy="21.6" r="2.7"/><circle cx="90.6" cy="24.4" r="2.7"/><circle cx="98.0" cy="28.6" r="2.7"/><circle cx="104.6" cy="33.9" r="2.7"/><circle cx="110.2" cy="40.3" r="2.7"/><circle cx="114.6" cy="47.5" r="2.7"/><circle cx="117.8" cy="55.4" r="2.7"/><circle cx="119.6" cy="63.6" r="2.7"/><circle cx="128.0" cy="72.1" r="2.7"/><circle cx="127.0" cy="80.5" r="2.7"/><circle cx="124.9" cy="88.7" r="2.7"/><circle cx="121.6" cy="96.5" r="2.7"/><circle cx="117.2" cy="103.7" r="2.7"/><circle cx="111.8" cy="110.3" r="2.7"/><circle cx="105.4" cy="115.9" r="2.7"/><circle cx="98.4" cy="120.6" r="2.7"/><circle cx="90.7" cy="124.2" r="2.7"/><circle cx="82.6" cy="126.6" r="2.7"/><circle cx="74.2" cy="127.8" r="2.7"/><circle cx="65.8" cy="127.8" r="2.7"/><circle cx="57.4" cy="126.6" r="2.7"/><circle cx="49.3" cy="124.2" r="2.7"/><circle cx="41.6" cy="120.6" r="2.7"/><circle cx="34.6" cy="115.9" r="2.7"/><circle cx="28.2" cy="110.3" r="2.7"/><circle cx="22.8" cy="103.7" r="2.7"/><circle cx="18.4" cy="96.5" r="2.7"/><circle cx="15.1" cy="88.7" r="2.7"/><circle cx="13.0" cy="80.5" r="2.7"/><circle cx="12.0" cy="72.1" r="2.7"/><circle cx="12.3" cy="63.7" r="2.7"/><circle cx="13.9" cy="55.3" r="2.7"/><circle cx="16.6" cy="47.3" r="2.7"/><circle cx="20.5" cy="39.8" r="2.7"/><circle cx="25.4" cy="32.9" r="2.7"/><circle cx="31.3" cy="26.8" r="2.7"/><circle cx="38.0" cy="21.6" r="2.7"/><circle cx="45.4" cy="17.5" r="2.7"/><circle cx="53.3" cy="14.5" r="2.7"/><circle cx="61.6" cy="12.6" r="2.7"/><circle cx="70.0" cy="12.0" r="2.7"/><circle cx="78.4" cy="12.6" r="2.7"/><circle cx="86.7" cy="14.5" r="2.7"/><circle cx="94.6" cy="17.5" r="2.7"/><circle cx="102.0" cy="21.6" r="2.7"/><circle cx="108.7" cy="26.8" r="2.7"/><circle cx="114.6" cy="32.9" r="2.7"/><circle cx="119.5" cy="39.8" r="2.7"/><circle cx="123.4" cy="47.3" r="2.7"/><circle cx="126.1" cy="55.3" r="2.7"/><circle cx="127.7" cy="63.7" r="2.7"/></g></svg>
+        <p>まん中は、遠くを見るための度数。そのまわりに、小さなレンズがたくさん入っています。</p>
+      </div>
+    </div>
+    <p class="note">※つくりを分かりやすくした図です。実際の見た目とは異なります。</p>
+    <div class="same">
+      <img src="images/kiririn/kiririn-point.png" alt="">
+      <div><p class="same-t">見た目も使い方も、<br>ふつうのメガネとほぼ同じ</p><p class="same-d">毎日のメガネとしてお使いいただけます。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-sky" id="product">
+  <div class="wrap">
+    <h2 class="h2">選べる2つのレンズ</h2>
+    <p class="lead">どちらも、お好きなフレームと組み合わせられます。</p>
+    <div class="cmp">
+      <div class="cmp-col">
+        <h3 class="cmp-name">ミヨスマート<small>MiYOSMART®</small></h3>
+        <div class="cmp-img"><img src="images/miyosmart-official-banner.jpg" alt="HOYA ミヨスマート" loading="lazy"></div>
+        <p class="cmp-row"><b>メーカー</b>HOYA</p>
+        <p class="cmp-row cmp-left"><b>つくり</b>まん中のまわりに、小さなレンズを配置（DIMSテクノロジー）</p>
+        <p class="cmp-price">レンズ代<strong>77,000円</strong>税込・フレーム代は別</p>
+        <a class="cmp-link" href="https://www.vc.hoya.co.jp/miyosmart/user/" target="_blank" rel="noopener">公式サイトを見る</a>
+      </div>
+      <div class="cmp-col">
+        <h3 class="cmp-name">ステレスト<small>Essilor® Stellest®</small></h3>
+        <div class="cmp-img"><img src="images/stellest-official-banner.jpg" alt="エシロール ステレスト" loading="lazy"></div>
+        <p class="cmp-row"><b>メーカー</b>エシロール</p>
+        <p class="cmp-row cmp-left"><b>つくり</b>まん中のまわりに、小さなレンズを輪のように配置（H.A.L.T.®テクノロジー）</p>
+        <p class="cmp-price">レンズ代<strong>79,200円</strong>税込・フレーム代は別</p>
+        <a class="cmp-link" href="https://stellest.jp/" target="_blank" rel="noopener">公式サイトを見る</a>
+      </div>
+    </div>
+    <p class="cmp-after">価格には、ケースと3つの保証・補償が含まれます。<br>レンズ選びは、眼科の処方箋をもとにご案内します。</p>
+  </div>
+</section>
+
+<section id="prescription">
+  <div class="wrap">
+    <h2 class="h2">眼科の処方箋は<br>ありますか？</h2>
+    <p class="lead">ご購入には、<span class="mk">眼科の処方箋が必要</span>です。</p>
+    <div class="rx">
+      <div class="rx-card bg-sky">
+        <h3 class="rx-q">はい、あります</h3>
+        <p class="rx-d">処方箋を持って、お近くのアイメガネへお越しください。</p>
+        <a href="#shop-search" class="btn">店舗を探して予約する</a>
+      </div>
+      <div class="rx-card bg-sky">
+        <h3 class="rx-q">まだ、ありません</h3>
+        <ul class="rx-choice">
+          <li>すぐに作りたい方は、先に眼科を受診してください。</li>
+          <li>先に話を聞きたい方は、お店で無料でご相談いただけます。</li>
+        </ul>
+        <a href="#shop-search" class="btn btn-line">無料相談できる店舗を探す</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-sky" id="warranty">
+  <div class="wrap">
+    <div class="war-head">
+      <div><h2 class="h2">買ったあとも安心<br>3つの保証・補償</h2></div>
+      <img src="images/kiririn/kiririn-thumbsup.png" alt="">
+    </div>
+    <p class="note" style="margin-bottom:18px">※ご購入時、中学生以下の方が対象です。</p>
+    <div class="war">
+      <details class="war-item">
+        <summary><span class="war-name">見え方保証（1年間）</span><span class="war-line"><span class="war-when">度数が変わった</span><span class="war-what">何度でも無料</span></span></summary>
+        <div class="war-body">新しい度数のレンズに交換します。<p class="note">※眼科を受診し、処方箋をご持参ください。</p></div>
+      </details>
+      <details class="war-item">
+        <summary><span class="war-name">品質保証（1年間）</span><span class="war-line"><span class="war-when">ふつうに使っていて壊れた</span><span class="war-what">無料で交換</span></span></summary>
+        <div class="war-body">フレームのメッキ・カラー不良や溶接部分の剥離、レンズのコート剥げ・ヒビ割れなどが対象です。<p class="note">※現品とお取り替えします。メガネをご持参ください。</p></div>
+      </details>
+      <details class="war-item">
+        <summary><span class="war-name">アイ情補償</span><span class="war-line"><span class="war-when">うっかり壊した</span><span class="war-what">1回目無料</span></span><span class="war-line"><span class="war-when">なくした</span><span class="war-what">50%引き</span></span></summary>
+        <div class="war-body">レンズにキズをつけた場合なども対象です。同じ商品でご用意します。<p class="note">※うっかり壊した場合、2回目以降は50%引きです。</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section id="support">
+  <div class="wrap">
+    <h2 class="h2">お子さまのメガネを<br>お店で支えます</h2>
+    <p class="lead">良いレンズも、かけ続けてこそ意味があります。</p>
+    <div class="sup">
+      <div class="sup-item"><img src="images/v2/frame.webp" alt="フレームを試す子ども" loading="lazy"><div><h3>軽くて安全な、子ども用フレーム</h3><p>お気に入りの色やデザインを選べます。</p></div></div>
+      <div class="sup-item"><img src="images/v2/fitting.webp" alt="かけ心地を調整するスタッフ" loading="lazy"><div><h3>眼鏡作製技能士が調整</h3><p>国家資格を持つスタッフが、成長に合わせてかけ心地を整えます。</p></div></div>
+      <div class="sup-item"><img src="images/v2/mente.webp" alt="メガネのメンテナンス" loading="lazy"><div><h3>メンテナンスは何度でも無料</h3><p>曲がりや汚れも、お持ちいただければ調整します。</p></div></div>
+    </div>
+    <p class="note" style="margin-top:16px">※画像はイメージです。</p>
+  </div>
+</section>
+
+<section class="bg-sky" id="flow">
+  <div class="wrap">
+    <h2 class="h2">ご購入の流れ</h2>
+    <p class="lead">ご注文から、約1週間でお渡しできます。</p>
+    <ol class="flow">
+      <li data-n="1"><span class="flow-place">眼科</span><h3>処方箋をもらう</h3><p>お近くの眼科を受診してください。</p></li>
+      <li data-n="2"><span class="flow-place">アイメガネ</span><h3>フレームを選ぶ</h3><p>処方箋をお持ちください。お顔に合わせて、かけ心地も調整します。</p></li>
+      <li data-n="3"><span class="flow-place">アイメガネ</span><h3>メガネを受け取る</h3><p>ご注文から1週間程度です。できあがりのご連絡もできます。</p></li>
+      <li data-n="4"><span class="flow-place">眼科</span><h3>仕上がりを確認する</h3><p>処方箋を出した眼科で、見え方を確認してもらいましょう。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec-shop" id="shop-search">
+  <div class="wrap">
+    <h2 class="h2">お近くの店舗を探す</h2>
+    <p class="shop-intro">全店でご相談いただけます。相談だけなら、処方箋はなくても大丈夫です。</p>
+    <div class="shop-geo-wrap">
+      <button type="button" class="shop-geo-btn" id="shopGeoBtn" onclick="searchByLocation()">現在地から探す</button>
+      <div class="shop-divider"><span>または、郵便番号で探す</span></div>
+    </div>
+    <div class="shop-search-form">
+      <span class="shop-zip-label">〒</span>
+      <input type="text" id="zip1" maxlength="3" placeholder="330" class="shop-zip-input" inputmode="numeric" autocomplete="off" aria-label="郵便番号の前3桁">
+      <span class="shop-zip-sep">-</span>
+      <input type="text" id="zip2" maxlength="4" placeholder="0846" class="shop-zip-input shop-zip-input-lg" inputmode="numeric" autocomplete="off" aria-label="郵便番号の後4桁(任意)">
+      <button type="button" class="shop-search-btn" onclick="searchShop()">検索</button>
+    </div>
+    <p id="shop-count" class="shop-count" style="display:none;" role="status" aria-live="polite"></p>
+    <div id="shop-results" class="shop-results"></div>
+  </div>
+</section>
+<a href="#shop-search" class="shop-back-top-fixed" id="shopBackFixed"><span class="shop-back-arrows">«</span><span class="shop-back-text">郵便番号検索に戻る</span></a>
+
+<section class="bg-sky" id="faq">
+  <div class="wrap">
+    <h2 class="h2" style="margin-bottom:22px">よくある質問</h2>
+    <details class="faq-item"><summary>何歳から使えますか？</summary><div>眼科医の判断によります。年齢や度数が合うかどうかは、かかりつけの眼科にご確認ください。</div></details>
+    <details class="faq-item"><summary>毎日かけても大丈夫ですか？</summary><div>はい。ふだんのメガネとしてお使いいただけます。スポーツのときなどは、スタッフまたは眼科医にご相談ください。</div></details>
+    <details class="faq-item"><summary>眼科に行かないと買えませんか？</summary><div>はい、眼科の処方箋が必ず必要です。ご相談だけなら、処方箋がなくても無料で承ります。</div></details>
+    <details class="faq-item"><summary>全部でいくらかかりますか？</summary><div>お好きなフレームの価格に、レンズ代を足した金額です。<br>ミヨスマート：77,000円（税込）<br>エシロール® ステレスト®：79,200円（税込）</div></details>
+    <details class="faq-item"><summary>子ども医療費助成は使えますか？</summary><div>対象外となる場合があります。くわしくは店舗スタッフへお問い合わせください。</div></details>
+    <details class="faq-item"><summary>どの店舗で買えますか？</summary><div>アイメガネ全店で取り扱っています。ご来店の前に、お電話でご確認いただくとスムーズです。</div></details>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <img src="images/kiririn/kiririn-wave.png" alt="">
+    <h2 class="h2">子どもの目のこと、<br>まずはご相談ください</h2>
+    <p>処方箋がまだない方も、お気軽にどうぞ。</p>
+    <a href="#shop-search" class="btn">相談できる店舗を探す</a>
+  </div>
+</section>
+</main>
+
+<footer class="footer"><div class="footer-in">
+  <img src="images/aimegane_logo.png" alt="アイメガネ">
+  <nav><a href="https://www.aimegane.com/" target="_blank" rel="noopener">アイメガネ公式サイト</a><a href="https://www.aimegane.com/privacy/" target="_blank" rel="noopener">プライバシーポリシー</a><a href="https://www.aimegane.com/inquiry/" target="_blank" rel="noopener">お問い合わせ</a></nav>
+  <p>アイジャパン株式会社<br>〒331-0812 埼玉県さいたま市北区宮原町1丁目505番地1<br>お客様相談室：<a href="tel:0120210110">0120-21-0110</a><br>© 2026 アイジャパン株式会社</p>
+  <p>MiYOSMART® はHOYA Corporationの登録商標です。Essilor®、Stellest® はEssilorLuxottica系列会社の登録商標です。本ページの製品情報は各社およびアイメガネの公式情報に基づいています。</p>
+</div></footer>
+
+<div class="sticky-cta"><a href="#shop-search" class="sticky-btn-primary" id="stickyCtaBtn">お近くの店舗を探す</a></div>
+<script>
+// パスワードゲート(レビュー用簡易ロック)
+(() => {
+  const PASSWORD = '2026MIYO';
+  const gate = document.getElementById('pwGate');
+  const input = document.getElementById('pwGateInput');
+  const btn = document.getElementById('pwGateBtn');
+  const error = document.getElementById('pwGateError');
+  if (!gate || !input || !btn) return;
+
+  const unlock = () => {
+    gate.classList.add('is-unlocked');
+    document.body.classList.remove('pw-locked');
+  };
+
+  if (localStorage.getItem('miyoLpUnlocked') === 'yes') {
+    unlock();
+  } else {
+    document.body.classList.add('pw-locked');
+  }
+
+  const tryUnlock = () => {
+    if (input.value === PASSWORD) {
+      localStorage.setItem('miyoLpUnlocked', 'yes');
+      error.style.display = 'none';
+      unlock();
+    } else {
+      error.style.display = 'block';
+    }
+  };
+  btn.addEventListener('click', tryUnlock);
+  input.addEventListener('keydown', e => { if (e.key === 'Enter') tryUnlock(); });
+})();
+
+// ハンバーガーメニュー(スマホ版)
+(() => {
+  const btn = document.querySelector('.pg-hamburger');
+  const menu = document.getElementById('pgMobileMenu');
+  if (!btn || !menu) return;
+  const closeMenu = () => {
+    btn.classList.remove('is-active');
+    btn.setAttribute('aria-expanded', 'false');
+    menu.classList.remove('is-open');
+  };
+  btn.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('is-open');
+    btn.classList.toggle('is-active', isOpen);
+    btn.setAttribute('aria-expanded', String(isOpen));
+  });
+  menu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
+})();
+
+// 店舗検索(アイメガネ全店・公式サイトで確認済みの確定データ)
+const SHOPS = [
+  { name:'アイメガネ本店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/01_honten.webp', zip:'331', addr:'〒331-8760 埼玉県さいたま市北区宮原町1-505-1', web:'https://www.aimegane.com/qualification/6395/', tel:'048-668-0001', lat:35.937226, lng:139.613603 },
+  { name:'アイメガネ与野イオン店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/02_yono_aeon.webp', zip:'338', addr:'〒338-0004 埼玉県さいたま市中央区本町西5-2-9', web:'https://www.aimegane.com/qualification/6938/', tel:'048-851-0001', lat:35.890863, lng:139.612513 },
+  { name:'アイメガネ与野本町店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/04_yonohonmachi.webp', zip:'338', addr:'〒338-0003 さいたま市中央区本町東1-6-3', web:'https://www.aimegane.com/qualification/7355/', tel:'048-852-0001', lat:35.878821, lng:139.622358 },
+  { name:'アイメガネ南浦和店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/1-南浦和外観修正.jpg', zip:'336', addr:'〒336-0017 埼玉県さいたま市南区南浦和3-2-5', web:'https://www.aimegane.com/qualification/6340/', tel:'048-885-0001', lat:35.846721, lng:139.669621 },
+  { name:'アイメガネ岩槻駅前通り店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/岩槻店舗外観写真.jpg', zip:'339', addr:'〒339-0055 埼玉県さいたま市岩槻区東町1-12', web:'https://www.aimegane.com/qualification/7356/', tel:'048-757-0001', lat:35.947905, lng:139.695562 },
+  { name:'アイメガネ上尾東口駅前店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/06_ageo.webp', zip:'362', addr:'〒362-0036 埼玉県上尾市宮本町4-18', web:'https://www.aimegane.com/qualification/7153/', tel:'048-773-0001', lat:35.97386, lng:139.587324 },
+  { name:'アイメガネ鴻巣東駅通り店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/IMG_0363.jpg', zip:'365', addr:'〒365-0039 埼玉県鴻巣市東2-6-2', web:'https://www.aimegane.com/qualification/6939/', tel:'048-542-0001', lat:36.0637, lng:139.5241 },
+  { name:'アイメガネ鴻巣ウニクス店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/25_kounosu_uniqus.webp', zip:'369', addr:'〒369-0116 埼玉県鴻巣市北新宿225-1', web:'https://www.aimegane.com/qualification/7358/', tel:'048-547-0001', lat:36.112509, lng:139.436912 },
+  { name:'アイメガネ熊谷ティアラ店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/08_kumgaya.webp', zip:'360', addr:'〒360-0037 埼玉県熊谷市筑波3-202', web:'https://www.aimegane.com/qualification/7359/', tel:'048-525-0001', lat:36.139479, lng:139.389063 },
+  { name:'アイメガネ深谷上柴西店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/202506改装深谷上芝.jpg', zip:'366', addr:'〒366-0052 埼玉県深谷市上柴町西3-7-9', web:'https://www.aimegane.com/qualification/6681/', tel:'048-572-0001', lat:36.18414, lng:139.300285 },
+  { name:'アイメガネ本庄南大通り店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/10_honjo.webp', zip:'367', addr:'〒367-0044 埼玉県本庄市見福3-13-12', web:'https://www.aimegane.com/shop/saitama/673/', tel:'0495-21-0001', lat:36.2394, lng:139.1917 },
+  { name:'アイメガネ富士見鶴馬店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/14_fujimi.webp', zip:'354', addr:'〒354-0021 埼玉県富士見市鶴馬1-25-1', web:'https://www.aimegane.com/qualification/7158/', tel:'049-251-0001', lat:35.851697, lng:139.541735 },
+  { name:'アイメガネ川越的場店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/kawagoematoba-1.jpg', zip:'350', addr:'〒350-1101 埼玉県川越市的場823-1', web:'https://www.aimegane.com/qualification/7159/', tel:'049-233-0001', lat:35.914154, lng:139.42809 },
+  { name:'アイメガネ坂戸にっさい店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/IMG_7521.jpg', zip:'350', addr:'〒350-0269 埼玉県坂戸市にっさい花みず木3-11-2', web:'https://www.aimegane.com/qualification/6940/', tel:'049-280-0001', lat:35.969359, lng:139.368666 },
+  { name:'アイメガネ東松山松本町店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/東松山2026.jpg', zip:'355', addr:'〒355-0014 埼玉県東松山市松本町2-7-1', web:'https://www.aimegane.com/qualification/7361/', tel:'0493-27-0001', lat:36.039377, lng:139.41351 },
+  { name:'アイメガネ嵐山バイパス店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/19_ranzan.webp', zip:'355', addr:'〒355-0215 埼玉県比企郡嵐山町平澤2610', web:'https://www.aimegane.com/qualification/7362/', tel:'0493-61-0001', lat:36.044584, lng:139.314798 },
+  { name:'アイメガネ小川大塚店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/21_ogawa.webp', zip:'355', addr:'〒355-0328 埼玉県比企郡小川町大塚541-1', web:'https://www.aimegane.com/qualification/7363/', tel:'0493-73-0001', lat:36.058609, lng:139.254464 },
+  { name:'アイメガネ寄居店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/22_yorii.webp', zip:'369', addr:'〒369-1203 埼玉県大里郡寄居町寄居1615-1', web:'https://www.aimegane.com/qualification/7364/', tel:'048-580-0001', lat:36.120921, lng:139.186708 },
+  { name:'アイメガネ日高店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/16_hidaka.webp', zip:'350', addr:'〒350-1231 埼玉県日高市鹿山301-6', web:'https://www.aimegane.com/qualification/5078/', tel:'042-986-0001', lat:35.896285, lng:139.337031 },
+  { name:'アイメガネイオンタウン毛呂山店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/26_aeontown_moroyama.webp', zip:'350', addr:'〒350-0436 埼玉県入間郡毛呂山町川角58-3', web:'https://www.aimegane.com/qualification/6941/', tel:'049-293-0001', lat:35.946429, lng:139.311799 },
+  { name:'アイメガネ秩父中宮地店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/23_chichibu.webp', zip:'368', addr:'〒368-0022 埼玉県秩父市中宮地町5-7', web:'https://www.aimegane.com/qualification/6682/', tel:'0494-21-0001', lat:36.0043, lng:139.08865 },
+  { name:'アイメガネ川口赤井店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/%E5%90%8D%E7%A7%B0%E6%9C%AA%E8%A8%AD%E5%AE%9A-3.jpg', zip:'334', addr:'〒334-0073 埼玉県川口市赤井4-16-19', web:'https://www.aimegane.com/qualification/7154/', tel:'048-280-0001', lat:35.829315, lng:139.738067 },
+  { name:'アイメガネエキア谷塚店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/28_ekiayatuka.webp', zip:'340', addr:'〒340-0028 埼玉県草加市谷塚1-1-23', web:'https://www.aimegane.com/qualification/7156/', tel:'048-924-0001', lat:35.81447, lng:139.799081 },
+  { name:'アイメガネ三郷南口駅前通り店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/11_misato_minamiguchi.webp', zip:'341', addr:'〒341-0024 埼玉県三郷市三郷1-27-7', web:'https://www.aimegane.com/qualification/7360/', tel:'048-949-0002', lat:35.841637, lng:139.881253 },
+  { name:'アイメガネ新越谷店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/27_shinkosigaya.webp', zip:'343', addr:'〒343-0857 埼玉県越谷市新越谷1-70-1', web:'https://www.aimegane.com/qualification/6133/', tel:'048-990-0001', lat:35.872129, lng:139.781357 },
+  { name:'アイメガネ蓮田関山店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/05_hasuda.webp', zip:'349', addr:'〒349-0121 埼玉県蓮田市関山2-6-13', web:'https://www.aimegane.com/qualification/7152/', tel:'048-764-0001', lat:35.989131, lng:139.646368 },
+  { name:'アイメガネ幸手エムズタウン店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/12_satte.webp', zip:'340', addr:'〒340-0155 埼玉県幸手市上高野824', web:'https://www.aimegane.com/qualification/7157/', tel:'0480-44-0001', lat:36.066043, lng:139.71615 },
+  { name:'アイメガネ羽生店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/13_hanyu.webp', zip:'348', addr:'〒348-0053 埼玉県羽生市南7-1-1', web:'https://www.aimegane.com/qualification/6937/', tel:'048-563-0001', lat:36.166224, lng:139.537497 },
+  { name:'アイメガネ小平小川町店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/kodaira.png', zip:'187', addr:'〒187-0032 東京都小平市小川町2-1328', web:'https://www.aimegane.com/qualification/6683/', tel:'042-347-6877', lat:35.73041, lng:139.473441 },
+  { name:'アイメガネザ・マーケットプレイス東大和店', photo:'https://www.aimegane.com/wp-content/uploads/2024/10/IMG_7097-修正.jpg', zip:'207', addr:'〒207-0021 東京都東大和市立野3-1344-1', web:'https://www.aimegane.com/qualification/6684/', tel:'042-843-7011', lat:35.751, lng:139.442 },
+  { name:'アイメガネ町田木曽店', photo:'https://www.aimegane.com/wp-content/uploads/2025/12/町田木曽外観.jpg', zip:'194', addr:'〒194-0036 東京都町田市木曽東3-8-1', web:'https://www.aimegane.com/qualification/7679/', tel:'042-724-0201', lat:35.561476, lng:139.425796 },
+  { name:'アイメガネおもちゃのまち西口店', photo:'https://www.aimegane.com/wp-content/uploads/2025/10/omocha-2-1.jpg', zip:'321', addr:'〒321-0206 栃木県下都賀郡壬生町あけぼの町5-5', web:'https://www.aimegane.com/qualification/7678/', tel:'0282-85-0001', lat:36.47107, lng:139.825802 },
+  { name:'アイメガネ宇都宮錦店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/31_utunomiyanisiki.webp', zip:'321', addr:'〒321-0967 栃木県宇都宮市錦3-9-11', web:'https://www.aimegane.com/qualification/7433/', tel:'028-627-0001', lat:36.574698, lng:139.89493 },
+  { name:'アイメガネ今市センショープラザ店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/32_imaichi.webp', zip:'321', addr:'〒321-2405 栃木県日光市芹沼1448-1', web:'https://www.aimegane.com/qualification/6680/', tel:'0288-23-0001', lat:36.741119, lng:139.70774 },
+  { name:'アイメガネ八千代台ユアエルム店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/35_yachiyodai.webp', zip:'276', addr:'〒276-0032 千葉県八千代市八千代台東1-1-10', web:'https://www.aimegane.com/qualification/7365/', tel:'047-485-0001', lat:35.700303, lng:140.073005 },
+  { name:'アイメガネ古河イオン店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/36_kogaaeon.webp', zip:'306', addr:'〒306-0012 茨城県古河市旭町1-2-17', web:'https://www.aimegane.com/qualification/7366/', tel:'0280-33-0001', lat:36.197244, lng:139.716929 },
+  { name:'アイメガネ藤岡店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/fujioka-2.jpg', zip:'375', addr:'〒375-0024 群馬県藤岡市藤岡937-1', web:'https://www.aimegane.com/qualification/7367/', tel:'0274-22-0001', lat:36.253775, lng:139.074382 },
+  { name:'アイメガネ焼津石津店', photo:'https://www.aimegane.com/wp-content/uploads/2024/03/38_yaizu.webp', zip:'425', addr:'〒425-0041 静岡県焼津市石津3-19-16', web:'https://www.aimegane.com/qualification/7369/', tel:'054-656-0001', lat:34.843318, lng:138.31291 },
+];
+
+// 郵便番号3桁プレフィックス→[緯度,経度]概算マップ(ユーザー入力位置の推定用)
+const ZIP_CENTERS = {
+  '100':[35.685,139.753],'101':[35.698,139.770],'102':[35.689,139.744],'103':[35.685,139.781],'104':[35.669,139.769],'105':[35.658,139.751],'106':[35.655,139.730],'107':[35.663,139.729],'108':[35.642,139.750],'110':[35.712,139.777],'111':[35.710,139.800],'112':[35.721,139.745],'113':[35.720,139.762],'114':[35.751,139.733],'115':[35.775,139.720],'116':[35.736,139.762],'120':[35.776,139.804],'121':[35.786,139.822],'130':[35.703,139.814],'131':[35.711,139.821],'132':[35.708,139.878],'133':[35.709,139.868],'134':[35.677,139.875],'135':[35.652,139.819],'136':[35.669,139.826],'140':[35.609,139.731],'141':[35.625,139.729],'142':[35.611,139.715],'143':[35.605,139.729],'144':[35.561,139.716],'145':[35.587,139.688],'146':[35.562,139.675],'150':[35.658,139.702],'151':[35.677,139.701],'152':[35.633,139.699],'153':[35.640,139.693],'154':[35.648,139.670],'155':[35.659,139.659],'156':[35.641,139.643],'157':[35.653,139.629],'158':[35.608,139.643],'160':[35.694,139.703],'161':[35.708,139.715],'162':[35.699,139.725],'163':[35.690,139.692],'164':[35.694,139.666],'165':[35.706,139.665],'166':[35.700,139.640],'167':[35.705,139.622],'168':[35.684,139.634],'169':[35.704,139.702],'170':[35.733,139.712],'171':[35.728,139.714],'173':[35.751,139.709],'174':[35.752,139.686],'175':[35.777,139.686],'176':[35.736,139.652],'177':[35.734,139.627],'178':[35.731,139.605],'179':[35.757,139.616],'180':[35.705,139.580],'181':[35.684,139.568],'182':[35.651,139.545],'183':[35.680,139.479],'184':[35.698,139.481],'185':[35.702,139.464],'186':[35.738,139.438],'187':[35.729,139.478],'188':[35.722,139.455],'189':[35.763,139.477],'190':[35.696,139.414],'191':[35.659,139.339],'192':[35.663,139.338],'193':[35.640,139.339],'194':[35.559,139.437],'195':[35.635,139.441],'196':[35.800,139.386],'197':[35.795,139.348],'198':[35.799,139.210],'201':[35.697,139.546],'202':[35.714,139.548],'203':[35.756,139.544],'204':[35.799,139.478],'205':[35.785,139.391],'206':[35.650,139.442],'207':[35.754,139.436],'208':[35.717,139.407],'211':[35.571,139.664],'212':[35.538,139.697],'213':[35.606,139.577],'214':[35.592,139.556],'215':[35.559,139.563],'216':[35.579,139.542],'220':[35.453,139.634],'221':[35.485,139.605],'222':[35.504,139.627],'223':[35.539,139.635],'224':[35.537,139.592],'225':[35.531,139.545],'226':[35.515,139.522],'227':[35.544,139.495],'230':[35.521,139.702],'231':[35.442,139.642],'232':[35.430,139.620],'233':[35.393,139.586],'234':[35.398,139.553],'235':[35.384,139.615],'236':[35.365,139.638],'237':[35.339,139.657],'238':[35.275,139.661],'239':[35.281,139.678],'240':[35.451,139.582],'241':[35.493,139.508],'243':[35.438,139.343],'245':[35.475,139.527],'250':[35.265,139.154],'252':[35.530,139.387],'253':[35.331,139.406],'254':[35.322,139.341],'257':[35.301,139.148],'270':[35.771,139.918],'271':[35.781,139.901],'272':[35.724,139.932],'273':[35.697,139.983],'274':[35.697,140.027],'275':[35.687,140.027],'276':[35.722,140.101],'277':[35.864,139.962],'278':[35.820,139.912],'279':[35.642,139.900],'290':[35.495,140.124],'295':[35.082,140.111],'296':[35.168,140.166],'298':[35.134,140.283],'299':[35.519,140.222],'300':[35.976,140.140],'301':[35.908,140.027],'302':[35.931,139.989],'305':[36.103,140.117],'306':[36.178,139.698],'307':[36.193,139.742],'308':[36.177,139.997],'309':[36.108,140.136],'310':[36.343,140.448],'311':[36.373,140.408],'312':[36.384,140.478],'313':[36.385,140.540],'314':[36.028,140.487],'315':[36.118,140.407],'316':[36.383,140.564],'317':[36.517,140.663],'318':[36.569,140.651],'319':[36.394,140.443],'320':[36.553,139.876],'321':[36.554,139.889],'322':[36.726,139.853],'323':[36.370,139.731],'324':[36.962,139.910],'325':[36.979,139.919],'326':[36.380,139.605],'327':[36.333,139.569],'328':[36.381,139.671],'329':[36.575,139.799],'330':[35.903,139.665],'331':[35.942,139.623],'332':[35.828,139.743],'333':[35.861,139.748],'334':[35.823,139.765],'335':[35.796,139.685],'336':[35.847,139.671],'337':[35.924,139.701],'338':[35.883,139.635],'339':[35.949,139.686],'340':[35.813,139.803],'341':[35.819,139.866],'342':[35.987,139.799],'343':[35.875,139.795],'344':[35.899,139.716],'345':[36.075,139.741],'346':[36.080,139.657],'347':[36.140,139.600],'348':[36.171,139.549],'349':[35.994,139.674],'350':[35.931,139.471],'351':[35.795,139.591],'352':[35.796,139.570],'353':[35.814,139.578],'354':[35.846,139.543],'355':[36.032,139.408],'356':[35.869,139.557],'357':[35.850,139.317],'358':[35.878,139.534],'359':[35.784,139.432],'360':[36.139,139.395],'361':[36.056,139.497],'362':[35.974,139.596],'363':[36.008,139.566],'364':[35.994,139.554],'365':[36.066,139.522],'366':[36.185,139.288],'367':[36.248,139.199],'368':[36.007,139.085],'369':[36.117,139.203],'370':[36.322,139.006],'371':[36.390,139.061],'372':[36.311,139.325],'373':[36.302,139.371],'374':[36.256,139.192],'375':[36.256,139.077],'376':[36.402,139.333],'377':[36.480,138.996],'378':[36.644,139.061],'379':[36.467,138.879],'380':[36.649,138.195],'381':[36.605,138.195],'400':[35.664,138.568],'410':[35.119,138.906],'411':[35.117,138.907],'412':[35.240,138.937],'413':[34.975,138.934],'414':[34.968,139.099],'415':[34.761,138.946],'416':[35.121,138.685],'417':[35.172,138.610],'418':[35.216,138.612],'419':[35.315,138.252],'420':[34.975,138.383],'421':[34.866,138.274],'422':[34.944,138.425],'423':[34.974,138.485],'424':[35.012,138.488],'425':[34.863,138.318],'426':[34.897,138.260],'427':[34.816,138.232],'428':[34.987,138.149],'429':[34.761,137.961],'430':[34.710,137.727],'431':[34.712,137.721],'432':[34.710,137.714],'433':[34.760,137.751],'434':[34.776,137.811],'435':[34.720,137.775],'436':[34.801,137.999],'437':[34.786,138.039],'438':[34.728,137.852],'439':[34.790,138.012],'440':[34.773,137.389]
+};
+
+function haversineKm(lat1,lng1,lat2,lng2){
+  const toRad=d=>d*Math.PI/180;
+  const R=6371;
+  const dLat=toRad(lat2-lat1);
+  const dLng=toRad(lng2-lng1);
+  const a=Math.sin(dLat/2)**2+Math.cos(toRad(lat1))*Math.cos(toRad(lat2))*Math.sin(dLng/2)**2;
+  return 2*R*Math.asin(Math.sqrt(a));
+}
+function renderShops(list){
+  return list.map(s=>`
+    <div class="shop-card">
+      <p class="shop-card-name">${s.name}</p>
+      <p class="shop-card-addr">${s.addr}</p>
+      ${s.distanceKm!=null?`<p class="shop-card-distance">お住まいから約 <strong>${s.distanceKm.toFixed(1)} km</strong></p>`:''}
+      <div class="shop-card-btns">
+        <a href="${s.web}" target="_blank" rel="noopener" class="shop-btn-web">WEB予約</a>
+        <a href="tel:${s.tel.replace(/-/g,'')}" class="shop-btn-tel">電話予約</a>
+      </div>
+    </div>
+  `).join('');
+}
+function renderHeroShop(s){
+  return `
+    <div class="shop-hero-card">
+      <div class="shop-hero-photo">${s.photo?`<img src="${s.photo}" alt="${s.name}" loading="lazy">`:`<div class="shop-hero-photo-ph"><span>📷 店舗写真</span></div>`}</div>
+      <div class="shop-hero-body">
+        <p class="shop-hero-badge">お客様に最も近い店舗</p>
+        <h3 class="shop-hero-name">${s.name}</h3>
+        <p class="shop-hero-addr">${s.addr}</p>
+        ${s.distanceKm!=null?`<p class="shop-hero-distance">お住まいから約 <strong>${s.distanceKm.toFixed(1)} km</strong></p>`:''}
+        <div class="shop-hero-btns">
+          <a href="${s.web}" target="_blank" rel="noopener" class="shop-hero-btn shop-hero-btn-web">WEB予約</a>
+          <a href="tel:${s.tel.replace(/-/g,'')}" class="shop-hero-btn shop-hero-btn-tel">電話予約</a>
+        </div>
+      </div>
+    </div>
+  `;
+}
+function showInitialShops(){
+  const resEl=document.getElementById('shop-results');
+  const countEl=document.getElementById('shop-count');
+  const initial=SHOPS.slice(0,3);
+  const rest=SHOPS.slice(3);
+  countEl.style.display='none';
+  resEl.innerHTML=`
+    <div class="shop-initial">${renderShops(initial)}</div>
+    ${rest.length>0?`
+    <div class="shop-more-wrap">
+      <div class="shop-more-list-outer">
+        <div class="shop-more-list" id="shopMoreList">${renderShops(rest)}</div>
+        <div class="shop-back-rail" id="shopBackRail"><a href="#shop-search" class="shop-back-top"><span class="shop-back-arrows">«</span>検索に戻る</a></div>
+      </div>
+      <button type="button" class="shop-more-btn" id="shopMoreBtn" onclick="toggleMoreShops()">
+        <span class="shop-more-btn-text">もっと見る</span>
+      </button>
+    </div>
+    `:''}
+  `;
+}
+let shopAccordionOpen=false;
+function updateBackBtnPos(){
+  const fb=document.getElementById('shopBackFixed');
+  if(!fb)return;
+  const results=document.getElementById('shop-results');
+  if(!results)return;
+  const rr=results.getBoundingClientRect();
+  fb.style.right=(window.innerWidth-rr.right-52)+'px';
+}
+function toggleMoreShops(){
+  const list=document.getElementById('shopMoreList');
+  const outer=list.closest('.shop-more-list-outer');
+  const btn=document.getElementById('shopMoreBtn');
+  const fb=document.getElementById('shopBackFixed');
+  const textEl=btn.querySelector('.shop-more-btn-text');
+  const isOpen=outer.classList.toggle('open');
+  list.classList.toggle('open',isOpen);
+  textEl.textContent=isOpen?'閉じる':'もっと見る';
+  btn.classList.toggle('open',isOpen);
+  shopAccordionOpen=isOpen;
+  if(fb){
+    if(isOpen){
+      updateBackBtnPos();
+      setTimeout(checkBackBtnVisibility,200);
+    } else {
+      fb.classList.remove('visible');
+    }
+  }
+}
+function checkBackBtnVisibility(){
+  const fb=document.getElementById('shopBackFixed');
+  if(!fb||!shopAccordionOpen)return;
+  const list=document.getElementById('shopMoreList');
+  if(!list)return;
+  const cards=list.querySelectorAll('.shop-card');
+  if(!cards.length)return;
+  const listRect=list.getBoundingClientRect();
+  const lastRect=cards[cards.length-1].getBoundingClientRect();
+  const vh=window.innerHeight;
+  const show=listRect.top<vh*0.8&&lastRect.top>vh*0.4;
+  fb.classList.toggle('visible',show);
+  updateBackBtnPos();
+}
+window.addEventListener('scroll',checkBackBtnVisibility,{passive:true});
+window.addEventListener('resize',updateBackBtnPos);
+
+// FV表示中はスティッキーCTAを隠す
+(function(){
+  const stickyCta=document.querySelector('.sticky-cta');
+  const hero=document.querySelector('.hero-v3');
+  if(!stickyCta||!hero)return;
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      stickyCta.classList.toggle('is-hidden',entry.isIntersecting);
+    });
+  },{threshold:0});
+  io.observe(hero);
+})();
+// 検索フォームより下にスクロールしたら、追従CTAのラベルを「検索に戻る」に切り替え
+(function(){
+  const btn=document.getElementById('stickyCtaBtn');
+  const searchForm=document.querySelector('.shop-search-form');
+  if(!btn||!searchForm)return;
+  const defaultHTML=btn.innerHTML;
+  const backHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"/><polyline points="5 12 12 5 19 12"/></svg>検索に戻る';
+  const io=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+      const scrolledPast = !entry.isIntersecting && entry.boundingClientRect.top < 0;
+      const showBack = scrolledPast && window.innerWidth <= 740;
+      btn.innerHTML = showBack ? backHTML : defaultHTML;
+      btn.classList.toggle('is-back', showBack);
+    });
+  },{threshold:0});
+  io.observe(searchForm);
+})();
+// HeartRails APIで7桁郵便番号→緯度経度を取得(建物レベル精度)
+async function fetchZipCoord(zip7){
+  try{
+    const res=await fetch(`https://geoapi.heartrails.com/api/json?method=searchByPostal&postal=${zip7}`);
+    const data=await res.json();
+    const loc=data?.response?.location?.[0];
+    if(loc && loc.x && loc.y){
+      return {lat:parseFloat(loc.y),lng:parseFloat(loc.x),addr:`${loc.prefecture}${loc.city}${loc.town}`};
+    }
+  }catch(e){}
+  return null;
+}
+function renderSearchResult(userLat,userLng,labelHtml){
+  const resEl=document.getElementById('shop-results');
+  const countEl=document.getElementById('shop-count');
+  const ranked=SHOPS.map(s=>({
+    ...s,
+    distanceKm:haversineKm(userLat,userLng,s.lat,s.lng)
+  })).sort((a,b)=>a.distanceKm-b.distanceKm);
+  countEl.style.display='block';
+  countEl.innerHTML=`${labelHtml}<br><small class="shop-count-note">※表示される距離は直線距離です。<br class="mobile-break">実際の道のりとは異なる場合があります。</small>`;
+  const hero=ranked[0];
+  const others=ranked.slice(1,5);
+  const rest=ranked.slice(5);
+  resEl.innerHTML=`
+    ${renderHeroShop(hero)}
+    <div class="shop-others-grid">${renderShops(others)}</div>
+    ${rest.length>0?`
+    <div class="shop-more-wrap">
+      <div class="shop-more-list-outer">
+        <div class="shop-more-list" id="shopMoreList">${renderShops(rest)}</div>
+      </div>
+      <button type="button" class="shop-more-btn" id="shopMoreBtn" onclick="toggleMoreShops()">
+        <span class="shop-more-btn-text">もっと見る</span>
+      </button>
+    </div>
+    `:''}
+  `;
+}
+function searchByLocation(){
+  const btn=document.getElementById('shopGeoBtn');
+  const countEl=document.getElementById('shop-count');
+  const resEl=document.getElementById('shop-results');
+  if(!navigator.geolocation){
+    countEl.style.display='block';
+    countEl.textContent='お使いの環境では現在地の取得に対応していません。郵便番号で検索してください。';
+    return;
+  }
+  btn.disabled=true;
+  countEl.style.display='block';
+  countEl.textContent='現在地を取得中…';
+  resEl.innerHTML='';
+  navigator.geolocation.getCurrentPosition(
+    pos=>{
+      btn.disabled=false;
+      renderSearchResult(pos.coords.latitude,pos.coords.longitude,'現在地から近い順');
+    },
+    ()=>{
+      btn.disabled=false;
+      countEl.textContent='現在地を取得できませんでした。郵便番号で検索してください。';
+    },
+    {timeout:10000}
+  );
+}
+async function searchShop(){
+  const z1=document.getElementById('zip1').value.trim();
+  const z2=document.getElementById('zip2').value.trim();
+  const zip=z1+z2;
+  const countEl=document.getElementById('shop-count');
+  const resEl=document.getElementById('shop-results');
+  if(zip.length<3){
+    showInitialShops();
+    return;
+  }
+  if(zip.length===7){
+    countEl.style.display='block';
+    countEl.textContent='位置情報を取得中…';
+    resEl.innerHTML='';
+    const coord=await fetchZipCoord(zip);
+    if(coord){
+      renderSearchResult(coord.lat,coord.lng,
+        `<span class="shop-count-zip">〒${z1}-${z2}</span>(${coord.addr})から近い順`);
+      return;
+    }
+  }
+  const center=ZIP_CENTERS[z1];
+  if(!center){
+    countEl.style.display='block';
+    countEl.textContent='この郵便番号の位置情報が見つかりませんでした。';
+    resEl.innerHTML='<p class="shop-empty">別の番号を試すか、下の店舗一覧からお近くの店舗をお探しください。</p>';
+    return;
+  }
+  renderSearchResult(center[0],center[1],
+    `<span class="shop-count-zip">〒${z1}${z2?'-'+z2:''}</span> から近い順`);
+}
+document.getElementById('zip1').addEventListener('input',function(){if(this.value.length>=3)document.getElementById('zip2').focus();});
+document.getElementById('zip1').addEventListener('keydown',function(e){
+  if(e.key!=='Enter')return;
+  e.preventDefault();
+  if(this.value.trim().length>=3)searchShop();
+  else document.getElementById('zip2').focus();
+});
+document.getElementById('zip2').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();searchShop();}});
+
+showInitialShops();
+</script>
+</body>
+</html>
